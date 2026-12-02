@@ -20,6 +20,10 @@ I wanted to make a Roblox game where you look after six little monsters, each wi
 - Turned findings into focused implementation and test work.
 - Kept technical evidence separate from claims about player or release readiness.
 
+## Design tradeoff: feedback versus complexity
+
+On a small screen, a player should understand which monster needs attention, what action is available, and what changed after the action. The technical sample below addresses a narrow part of that problem: maintaining predictable state snapshots for UI updates. It does not establish that the full game achieves that goal.
+
 ## A closer look at game state
 
 The standalone [`StatePatch.luau`](src/StatePatch.luau) sample demonstrates copy-on-write state updates: a patch changes only the required branches, keeps the caller’s previous snapshot untouched, and shares unaffected subtrees.
@@ -30,9 +34,13 @@ This sample was reconstructed for the portfolio and is not a copy of the private
 
 Read [the technical note](docs/TECHNICAL_SAMPLE.md) for the reasoning behind the sample.
 
-## Where the game stands
+## Project status and limitations
 
 The artwork and technical sample demonstrate the concept, design direction, and a narrow piece of engineering reasoning. They do not establish that the complete game is publicly released, commercially ready, or validated with unfamiliar players.
 
 The original development repository remains private. This showcase excludes the private source tree, place files, credentials, service identifiers, monetization configuration, internal planning packets, and unreleased implementation details.
 
+
+## More of my work
+
+[Portfolio](https://jay-clites-work-archive.the-fi9der.chatgpt.site) · [GitHub profile](https://github.com/c0in-my9r) · [LinkedIn](https://www.linkedin.com/in/justin-clites/)
