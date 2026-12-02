@@ -2,9 +2,9 @@
 
 ![Tiny Terrors Daycare promotional artwork](assets/tiny-terrors-daycare.png)
 
-Tiny Terrors Daycare is a Roblox development project about caring for six little monsters, learning their personalities, and managing a playful daycare. This public repository is a deliberately small portfolio showcase—not the full game repository.
+I wanted to make a Roblox game where you look after six little monsters, each with its own needs and personality. The daycare should feel a little chaotic. The controls should feel clear, even when you’re playing on a phone. I pulled out a few pieces of the project here, including a small example of how I approached game state.
 
-## What the project explores
+## What I wanted the game to do
 
 - A care loop that is understandable on a phone.
 - Six creatures with distinct needs and personalities.
@@ -12,7 +12,7 @@ Tiny Terrors Daycare is a Roblox development project about caring for six little
 - Clear feedback when a player’s action changes the game state.
 - Testing around persistence, UI behavior, pacing, and failure cases.
 
-## My contribution
+## What I worked on
 
 - Defined the game concept, priorities, and player-facing experience.
 - Guided AI-assisted development and iterative review.
@@ -20,7 +20,7 @@ Tiny Terrors Daycare is a Roblox development project about caring for six little
 - Turned findings into focused implementation and test work.
 - Kept technical evidence separate from claims about player or release readiness.
 
-## Selected technical sample
+## A closer look at game state
 
 The standalone [`StatePatch.luau`](src/StatePatch.luau) sample demonstrates copy-on-write state updates: a patch changes only the required branches, keeps the caller’s previous snapshot untouched, and shares unaffected subtrees.
 
@@ -30,7 +30,7 @@ This sample was reconstructed for the portfolio and is not a copy of the private
 
 Read [the technical note](docs/TECHNICAL_SAMPLE.md) for the reasoning behind the sample.
 
-## Current status and boundaries
+## Where the game stands
 
 The artwork and technical sample demonstrate the concept, design direction, and a narrow piece of engineering reasoning. They do not establish that the complete game is publicly released, commercially ready, or validated with unfamiliar players.
 
